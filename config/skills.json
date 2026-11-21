@@ -22,8 +22,8 @@
       "license_file": "THIRD_PARTY_LICENSES/mattpocock-skills-LICENSE",
       "baseline": {
         "type": "reviewed-github-commit",
-        "captured_on": "2026-10-15",
-        "commit": "49dd158d1076134a641b33efb035946536778336",
+        "captured_on": "2026-11-21",
+        "commit": "abeeaf95660ba9e8b7c753eb38f441ca707a8823",
         "note": "Reviewed included skills and reference files on main at this commit; raw Git UTF-8/LF bytes underpin hashes and translation contracts. Local ask-matt routing, to-tickets mode selection and wait-what language behavior are retained; upstream distribution policies and uncollected skills are outside this adoption."
       }
     }
@@ -57,7 +57,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": true,
       "required_english_terms": ["fixed point", "Standards", "Spec", "parallel sub-agents", "smell baseline"],
-      "baseline_skill_sha256": "09eb147f793e4647949edd32dbad278f0554dfb56e0d46b699cd4c2c55bf0357"
+      "baseline_skill_sha256": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd"
     },
     {
       "name": "diagnosing-bugs",
@@ -110,7 +110,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": true,
       "required_english_terms": ["interview", "shared understanding", "design tree", "facts", "decisions", "rounds", "frontier"],
-      "baseline_skill_sha256": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15"
+      "baseline_skill_sha256": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2"
     },
     {
       "name": "grill-me",
@@ -160,7 +160,7 @@
       "allow_implicit_invocation": false,
       "required_english_terms": ["spec", "task graph", "frontier", "integration branch", "context pointers", "tdd", "code-review"],
       "source_id": "mattpocock-skills",
-      "baseline_skill_sha256": "7a22dd2e60b8fcece478ced9d2533582adf3520d695acd3ab715341535c9e56d"
+      "baseline_skill_sha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1"
     },
     {
       "name": "improve-codebase-architecture",
@@ -170,7 +170,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": false,
       "required_english_terms": ["deepening opportunities", "shallow modules", "deep modules", "testability", "AI-navigability"],
-      "baseline_skill_sha256": "552240a5ab5cec6b67c15dd1ad6e9f6962b1bca6ce870059a8c2713760c20392"
+      "baseline_skill_sha256": "35b03a3db61e0f5aa333ea59b54963e45a3d2ace6649b2ef4f9576603e2582a6"
     },
     {
       "name": "integrating-frontend-apis",
@@ -214,7 +214,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": true,
       "required_english_terms": ["background agent", "primary sources", "first-party APIs"],
-      "baseline_skill_sha256": "985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4"
+      "baseline_skill_sha256": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33"
     },
     {
       "name": "retro",
@@ -234,7 +234,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": false,
       "required_english_terms": ["per-repo configuration", "Issue tracker", "Triage labels", "Domain docs", "single-context", "multi-context"],
-      "baseline_skill_sha256": "f148858ffb7f63c03c06fca06e6fdb1d91a35c6b293244b8fdfacd5f4cc028c4"
+      "baseline_skill_sha256": "b01e05bfe8c323171275c6ceec78b12f1bd4c62dfd26c2cfe8be806d3883f1ed"
     },
     {
       "name": "tdd",
@@ -311,7 +311,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": false,
       "required_english_terms": ["destination", "wayfinding", "shared map", "decision tickets", "frontier", "fog of war", "HITL", "AFK"],
-      "baseline_skill_sha256": "9be7b478c389605a24517d27752f278933588da97a1b5921b165f455edf4c5b7"
+      "baseline_skill_sha256": "0c9fa96791aebf3b7d654cf35c6aadde97d81f57c17b07d13b27c14d9c46561f"
     },
     {
       "name": "writing-for-agents",

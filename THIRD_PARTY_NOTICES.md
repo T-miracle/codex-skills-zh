@@ -6,8 +6,8 @@
 ## mattpocock/skills
 
 当前集合中的 25 个外部 Skill 选自 [`mattpocock/skills`](https://github.com/mattpocock/skills)。
-2026-10-15 审阅并采纳已收录技能及其配套文件在 `main` 的提交
-[`49dd158d1076134a641b33efb035946536778336`](https://github.com/mattpocock/skills/commit/49dd158d1076134a641b33efb035946536778336)。
+2026-11-21 审阅并采纳已收录技能及其配套文件在 `main` 的提交
+[`abeeaf95660ba9e8b7c753eb38f441ca707a8823`](https://github.com/mattpocock/skills/commit/abeeaf95660ba9e8b7c753eb38f441ca707a8823)。
 对应路径和精确原始字节哈希见 [`config/skills.json`](config/skills.json)。原项目由 Matt Pocock
 于 2026 年以 MIT License 发布。
 
@@ -36,7 +36,13 @@
   阻塞边与父子关系分离、测试接缝覆盖取舍、调研标签与分支规则、tracker 命令和标签创建。
   `ask-matt` 的路由说明同步指向本地 `to-tickets` 双模式；后者允许建立子议题关联，
   同时保留父议题其他内容与状态。未引入上游分发流程、维护政策或未收录技能。
+- 2026-11-21 合入 7 个技能入口和 3 个配套文件更新：子代理使用全新上下文窗口，
+  `implement-spec` 为每张工单和审查修复启动新的实施代理；setup 增加远端可访问性检查、
+  旧版领域文档迁移提示，并修复 GitHub 目标仓库检查、评论后关闭、PR 正文读取、
+  原生阻塞关系及 GitLab MR 列表和地图子项查询。保留已有本地适配与调用策略，
+  未引入实验技能 `chief-of-staff`、`software-factory` 或上游分发与维护流程。
 
 完整许可证见 [`THIRD_PARTY_LICENSES/mattpocock-skills-LICENSE`](THIRD_PARTY_LICENSES/mattpocock-skills-LICENSE)。
 历史采纳记录见 [10 月 6 日调查](docs/research/mattpocock-skills-upstream-2026-10-06.md)，
-本次比较及采纳记录见 [10 月 15 日调查](docs/research/mattpocock-skills-upstream-2026-10-15.md)。
+[10 月 15 日调查](docs/research/mattpocock-skills-upstream-2026-10-15.md)；
+本次比较及采纳记录见 [11 月 21 日同步](docs/research/mattpocock-skills-upstream-2026-11-21.md)。

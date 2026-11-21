@@ -21,7 +21,7 @@
 设置为 `yes` 后，MR 使用与 issue 相同的标签和状态，并采用对应的 `glab mr` 命令：
 
 - **读取 MR（Read an MR）**：`glab mr view <number> --comments`，并用 `glab mr diff <number>` 获取差异。
-- **列出待分流的外部 MR（List external MRs for triage）**：运行 `glab mr list -F json`，然后只保留作者不是项目成员／所有者的 MR（即贡献者提交的 MR，而不是维护者正在进行的工作）。
+- **列出待分流的外部 MR（List external MRs for triage）**：运行 `glab mr list -O json`，然后只保留作者不是项目成员／所有者的 MR（即贡献者提交的 MR，而不是维护者正在进行的工作）。
 - **评论／加标签／关闭（Comment / label / close）**：`glab mr note`、`glab mr update --label`/`--unlabel`、`glab mr close`。
 
 与 GitHub 不同，GitLab 分别为 issue 和 MR 编号，因此只要知道维护者指的是哪种入口，`#42` 就没有歧义。
@@ -39,8 +39,8 @@
 供 `/wayfinder` 使用。**地图（map）**是一个 issue，**子项（child）** issue 则作为工单。
 
 - **地图（Map）**：带有 `wayfinder:map` 标签的单个 issue，正文包含 Notes / Decisions-so-far / Fog。使用 `glab issue create --label wayfinder:map`。（在支持原生 epic 的 GitLab 层级中，也可由 epic 承载地图；带标签的 issue 在所有层级都可用。）
-- **子工单（Child ticket）**：说明顶部包含 `Part of #<map>`，并带有 `wayfinder:<type>` 标签（`research`/`prototype`/`grilling`/`task`）的 issue。认领后，将工单分配给负责推进的开发者。
+- **子工单（Child ticket）**：说明顶部包含 `Part of #<map>`、关联到地图（`glab issue create --linked-issues <map> --link-type relates_to`），并带有 `wayfinder:<type>` 标签（`research`/`prototype`/`grilling`/`task`）的 issue。认领后，将工单分配给负责推进的开发者。
 - **阻塞（Blocking）**：使用 GitLab 的**原生阻塞链接（native blocking link）**：这是规范且在 UI 中可见的表示。把 `/blocked_by #<n>` 快捷操作作为 note 发布（`glab issue note <child> --message "/blocked_by #<blocker>"`），即可添加链接。原生阻塞链接属于 Premium/Ultimate 功能；在免费层级（或功能不可用时），回退到说明顶部的 `Blocked by: #<n>, #<n>` 行。所有阻塞项关闭后，工单即解除阻塞。
-- **前沿查询（Frontier query）**：运行 `glab issue list -O json` 并把范围限定为地图子项；排除存在开放阻塞项：指向开放 issue 的原生 `blocked_by` 链接（`glab api projects/:id/issues/<child-iid>/links`），或 `Blocked by` 行中的开放 issue：或已有受理人的条目；按地图顺序取第一个。
+- **前沿查询（Frontier query）**：使用 `glab api projects/:id/issues/<map>/links` 列出地图子项，保留带有 `wayfinder:<type>` 标签的开放 issue；排除存在开放阻塞项：指向开放 issue 的原生 `blocked_by` 链接（`glab api projects/:id/issues/<child-iid>/links`），或 `Blocked by` 行中的开放 issue：或已有受理人的条目；按地图顺序取第一个。
 - **认领（Claim）**：`glab issue update <n> --assignee @me`：这是会话中的第一次写操作。
 - **解决（Resolve）**：先运行 `glab issue note <n> --message "<answer>"`，再运行 `glab issue close <n>`，随后把上下文指针（摘要 + 链接）追加到地图的 Decisions-so-far。

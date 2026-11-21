@@ -21,7 +21,7 @@ description: "为工程 skills 配置当前仓库，包括 issue tracker、triag
 
 - `git remote -v` 和 `.git/config`：这是 GitHub 仓库吗？是哪一个？
 - 仓库根目录的 `AGENTS.md` 和 `CLAUDE.md`：其中是否有文件存在？是否已经包含 `## Agent skills` 章节？
-- 仓库根目录的 `GLOSSARY.md` 和 `GLOSSARY-MAP.md`
+- 仓库根目录的 `GLOSSARY.md` 和 `GLOSSARY-MAP.md`，以及旧版 `CONTEXT.md` / `CONTEXT-MAP.md`。如果存在旧版文件，提议用 `git mv` 将其改为对应的 `GLOSSARY` 名称，并同步改写 `docs/agents/domain.md` 中的名称。
 - `docs/adr/` 和所有 `src/*/docs/adr/` 目录
 - `docs/agents/`：本技能之前生成的内容是否已经存在？
 - `.scratch/`：表示本地 Markdown 议题跟踪器约定可能已经在使用
@@ -46,6 +46,8 @@ description: "为工程 skills 配置当前仓库，包括 issue tracker、triag
 - **其他（Other）**（Jira、Linear 等）：要求用户用一个段落描述工作流；本技能将其记录为自由格式文字
 
 将选择记录在 `docs/agents/issue-tracker.md`。GitHub 和 GitLab 模板带有“将 PR 作为请求入口（PRs as a request surface）”标志，默认为**关闭**：保持关闭且不要主动提出；希望把外部 PR 纳入分诊队列的用户以后可以在文件中切换该标志。
+
+GitHub 或 GitLab 跟踪器需要一个可访问的仓库。用户选择其中之一而没有任何 `git remote` 指向该主机时，向用户获取仓库 URL 并配置连接（必要时执行 `git init`，再执行 `git remote add origin <url>`），然后才能继续。在当前目录中运行 `gh repo view` / `glab repo view` 能显示该项目时才算完成；如果失败，停止并告诉用户缺少什么。
 
 **B 节：分诊标签词汇（Triage label vocabulary）。**如果没有安装 `triage` 技能（探索结果会告诉你），就完全跳过本节：未安装的技能不需要标签。
 

@@ -3,7 +3,7 @@ name: research
 description: "针对问题调查高可信 primary sources，并将带引用的结果写入仓库 Markdown 文件；当用户要求 research、收集文档或 API 事实，或将阅读工作委派给 background agent 时使用。"
 ---
 
-启动一个**后台智能体（background agent）**开展调研，这样它在阅读资料时你仍可继续工作。
+启动一个**后台智能体（background agent）**开展调研，这样它在阅读资料时你仍可继续工作。使用全新的上下文窗口启动它。
 
 它的任务：
 

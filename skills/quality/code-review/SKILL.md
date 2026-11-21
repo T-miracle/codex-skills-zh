@@ -8,7 +8,7 @@ description: "从固定点（commit、branch、tag 或 merge-base）开始，沿
 - **规范（Standards）**：代码是否符合本仓库记录的编码规范？
 - **规格（Spec）**：代码是否忠实实现了来源议题或规格？
 
-两个轴都由**并行子智能体（parallel sub-agents）**运行，避免彼此污染上下文；随后由本技能汇总它们的发现。
+两个轴都由**并行子智能体（parallel sub-agents）**运行，避免彼此污染上下文；随后由本技能汇总它们的发现。每个子智能体都使用全新的上下文窗口启动。
 
 你应当已经获得议题跟踪器（issue tracker）。如果没有，请提醒用户运行 `/setup-matt-pocock-skills`。
 
