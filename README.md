@@ -12,7 +12,7 @@
 
 | 目录 | 中文含义 | Skills |
 | --- | --- | --- |
-| `development` | 开发实施：代码实现、注释、试验与测试 | `documenting-code`、`implement`、`implement-spec`、`integrating-frontend-apis`、`organizing-frontend-components`、`prototype`、`tdd`、`writing-vue-components` |
+| `development` | 开发实施：代码实现、注释、试验与测试 | `documenting-code`、`implement`、`implement-spec`、`integrating-frontend-apis`、`modern-web-guidance`、`organizing-frontend-components`、`prototype`、`tdd`、`writing-vue-components` |
 | `planning` | 需求与方案：形成模型、规格、工单或设计决策 | `codebase-design`、`domain-modeling`、`grill-with-docs`、`to-spec`、`to-tickets` |
 | `quality` | 质量保障：审查、诊断、架构评估与会话复盘 | `code-review`、`diagnosing-bugs`、`improve-codebase-architecture`、`retro` |
 | `knowledge` | 研究与学习：沉淀事实、知识和智能体文档写作方法 | `research`、`teach`、`writing-for-agents` |
@@ -61,6 +61,9 @@
 链接记录的是各自电脑上的实际路径，不要求不同电脑使用相同目录名，也支持中文路径。
 
 ## 安装
+
+`modern-web-guidance` 随清单安装，Codex 可在匹配的前端任务中自动调用。每台电脑需要
+Node.js 22+ 和 npm 才能检索指南，首次调用时 npm 会下载技能中固定的版本。
 
 ### Windows（推荐）
 

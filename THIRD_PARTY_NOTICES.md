@@ -3,6 +3,14 @@
 本文件记录当前集合实际收录的外部内容。自编内容适用本仓库的 [`LICENSE`](LICENSE)。
 引入其他来源时，应增加来源记录并保存许可证或其他必要授权说明。
 
+## GoogleChrome/modern-web-guidance
+
+本仓库于 2026-12-04 依据 `main` 的提交 `9eb7c2884b645e85d6da1731fcaa96f5146f01a6`
+适配了通用 Web 开发 Skill。中文入口保留指南检索、Baseline 兼容判断和旧写法扫描，
+将 CLI 固定到 npm 发行版 `1.0.3`，并添加 Codex 自动调用策略和本地调用用例。[上游 Skill](https://github.com/GoogleChrome/modern-web-guidance/blob/9eb7c2884b645e85d6da1731fcaa96f5146f01a6/skills/modern-web-guidance/SKILL.md)
+
+上游软件采用 Apache License 2.0。指南正文由 npm 包按需提供，上游将 `guides/` 下的文档和指南标注为 CC BY 4.0。[软件许可证副本](THIRD_PARTY_LICENSES/googlechrome-modern-web-guidance-LICENSE) · [上游许可说明](https://github.com/GoogleChrome/modern-web-guidance/blob/9eb7c2884b645e85d6da1731fcaa96f5146f01a6/README.md#license)
+
 ## mattpocock/skills
 
 当前集合中的 25 个外部 Skill 选自 [`mattpocock/skills`](https://github.com/mattpocock/skills)。
