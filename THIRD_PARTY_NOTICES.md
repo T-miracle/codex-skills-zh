@@ -6,8 +6,8 @@
 ## mattpocock/skills
 
 当前集合中的 25 个外部 Skill 选自 [`mattpocock/skills`](https://github.com/mattpocock/skills)。
-2026-11-21 审阅并采纳已收录技能及其配套文件在 `main` 的提交
-[`abeeaf95660ba9e8b7c753eb38f441ca707a8823`](https://github.com/mattpocock/skills/commit/abeeaf95660ba9e8b7c753eb38f441ca707a8823)。
+2026-12-08 审阅并采纳已收录技能及其配套文件在 `main` 的提交
+[`9169c92c5e536f285f006f878095963b4afc675e`](https://github.com/mattpocock/skills/commit/9169c92c5e536f285f006f878095963b4afc675e)。
 对应路径和精确原始字节哈希见 [`config/skills.json`](config/skills.json)。原项目由 Matt Pocock
 于 2026 年以 MIT License 发布。
 
@@ -41,8 +41,12 @@
   旧版领域文档迁移提示，并修复 GitHub 目标仓库检查、评论后关闭、PR 正文读取、
   原生阻塞关系及 GitLab MR 列表和地图子项查询。保留已有本地适配与调用策略，
   未引入实验技能 `chief-of-staff`、`software-factory` 或上游分发与维护流程。
+- 2026-12-08 合入 13 个技能入口及 5 个配套文件的更新，包括未提交改动审查、工单关联规格与父议题标题、
+  GitHub 子议题查询、限界上下文布局和教学模板清理。`implement` 保留先审查、获授权后提交的本地顺序，
+  因此其 `translation_contract` 改为 `false`。PR 操作及 ADR 清理遵循用户授权和仓库规则。
 
 完整许可证见 [`THIRD_PARTY_LICENSES/mattpocock-skills-LICENSE`](THIRD_PARTY_LICENSES/mattpocock-skills-LICENSE)。
 历史采纳记录见 [10 月 6 日调查](docs/research/mattpocock-skills-upstream-2026-10-06.md)，
-[10 月 15 日调查](docs/research/mattpocock-skills-upstream-2026-10-15.md)；
-本次比较及采纳记录见 [11 月 21 日同步](docs/research/mattpocock-skills-upstream-2026-11-21.md)。
+[10 月 15 日调查](docs/research/mattpocock-skills-upstream-2026-10-15.md)和
+[11 月 21 日同步](docs/research/mattpocock-skills-upstream-2026-11-21.md)。
+本次比较及采纳记录见 [12 月 8 日同步](docs/research/mattpocock-skills-upstream-2026-12-08.md)。

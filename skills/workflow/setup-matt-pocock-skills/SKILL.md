@@ -26,13 +26,13 @@ description: "为工程 skills 配置当前仓库，包括 issue tracker、triag
 - `docs/agents/`：本技能之前生成的内容是否已经存在？
 - `.scratch/`：表示本地 Markdown 议题跟踪器约定可能已经在使用
 - 是否安装了 `triage` 技能？（本技能旁边存在 `triage` 技能目录，或者可用技能中包含 `triage`。）这决定是否需要运行 B 节。
-- 单仓多包信号（monorepo signals）：`pnpm-workspace.yaml`、`workspaces` 字段（位于 `package.json` 中），或者非空的 `packages/*`（具有自己的 `src/`）。这些信号只会出现在真正的大型多包仓库中；缺少这些信号意味着单上下文（single-context），几乎所有仓库都是如此。
+- DDD 意义上的[限界上下文](https://martinfowler.com/bliki/BoundedContext.html)。几乎所有仓库都只有一个限界上下文。
 
 ### 2. 呈现发现并询问
 
 总结现有内容和缺失内容。然后按顺序处理各节：一次处理一节、取得一个答案，再进入下一节。
 
-每一节都先给出推荐答案，使用户只需一个词即可接受。只有在选择确实会产生分支时才提供一行解释；如果探索已经确定答案，就完全跳过该节（未安装 `triage` 时跳过 B 节；不存在单体仓库时跳过 C 节）。
+每一节都先给出推荐答案，使用户只需一个词即可接受。选择确实会产生分支时，用一行说明。探索已经确定答案时，跳过该节（未安装 `triage` 时跳过 B 节，只有一个限界上下文时跳过 C 节）。
 
 **A 节：议题跟踪器（Issue tracker）。**
 
@@ -45,7 +45,7 @@ description: "为工程 skills 配置当前仓库，包括 issue tracker、triag
 - **本地 Markdown（Local markdown）**：议题以文件形式位于本仓库的 `.scratch/<feature>/` 下（适合个人项目或没有远程仓库的项目）
 - **其他（Other）**（Jira、Linear 等）：要求用户用一个段落描述工作流；本技能将其记录为自由格式文字
 
-将选择记录在 `docs/agents/issue-tracker.md`。GitHub 和 GitLab 模板带有“将 PR 作为请求入口（PRs as a request surface）”标志，默认为**关闭**：保持关闭且不要主动提出；希望把外部 PR 纳入分诊队列的用户以后可以在文件中切换该标志。
+将选择记录在 `docs/agents/issue-tracker.md`。GitHub 和 GitLab 模板带有“将 PR 作为请求入口（PRs as a request surface）”标志，默认**关闭**。沿用默认值。如果用户希望把外部 PR 纳入分诊队列，以后可在文件中切换该标志。
 
 GitHub 或 GitLab 跟踪器需要一个可访问的仓库。用户选择其中之一而没有任何 `git remote` 指向该主机时，向用户获取仓库 URL 并配置连接（必要时执行 `git init`，再执行 `git remote add origin <url>`），然后才能继续。在当前目录中运行 `gh repo view` / `glab repo view` 能显示该项目时才算完成；如果失败，停止并告诉用户缺少什么。
 
@@ -59,7 +59,7 @@ GitHub 或 GitLab 跟踪器需要一个可访问的仓库。用户选择其中�
 
 **C 节：领域文档（Domain docs）。**默认采用**单上下文（single-context）**：仓库根目录放置一个 `GLOSSARY.md` 和 `docs/adr/`。这适合几乎所有仓库；无需询问即可写入。
 
-只有当探索发现单仓多包信号时，才提供**多上下文（multi-context）**选项：由根目录 `GLOSSARY-MAP.md` 指向各上下文的 `GLOSSARY.md` 文件。然后确认用户需要哪种布局。
+只有当探索发现多个限界上下文时，才提供**多上下文（multi-context）**选项，由根目录 `GLOSSARY-MAP.md` 指向各上下文的 `GLOSSARY.md` 文件。然后确认用户需要哪种布局。
 
 ### 3. 确认并编辑
 
@@ -100,6 +100,8 @@ GitHub 或 GitLab 跟踪器需要一个可访问的仓库。用户选择其中�
 [one-line summary of layout: "single-context" or "multi-context"]. See `docs/agents/domain.md`.
 ```
 
+在 GitLab 项目中，在 `### Issue tracker` 摘要末尾加一句：“使用 `pr` 技能编写合并请求（MR）说明。”
+
 包含 `### Triage labels` 子区块并写入 `docs/agents/triage-labels.md`，但仅限已经安装 `triage` 且运行了 B 节的情况。否则两者都省略。
 
 如果在 GitHub 或 GitLab 上运行了 B 节，为跟踪器中缺失的每个已配置标签执行创建操作（`gh label create` / `glab label create`）。
@@ -116,4 +118,4 @@ GitHub 或 GitLab 跟踪器需要一个可访问的仓库。用户选择其中�
 
 ### 5. 完成
 
-告诉用户配置已经完成，并说明哪些工程技能现在会读取这些文件。提醒用户以后可以直接编辑 `docs/agents/*.md`：只有想要切换议题跟踪器或从头重新配置时，才需要再次运行本技能。
+告诉用户配置已经完成，并提醒他们以后可以直接编辑 `docs/agents/*.md`。切换议题跟踪器或从头配置时，再次运行本技能。

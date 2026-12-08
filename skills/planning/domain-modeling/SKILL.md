@@ -9,7 +9,7 @@ description: "构建并完善项目的 domain model；当用户讨论代码库�
 
 ## 文件结构
 
-大多数仓库只有一个上下文（context）：
+大多数仓库只有一个 DDD 意义上的[限界上下文](https://martinfowler.com/bliki/BoundedContext.html)：
 
 ```
 /

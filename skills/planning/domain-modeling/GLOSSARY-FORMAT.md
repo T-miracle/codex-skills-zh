@@ -14,11 +14,11 @@
 _Avoid_: Purchase, transaction
 
 **Invoice**:
-A request for payment sent to a customer after delivery.
+A request for payment for an **Order**, sent to its **Customer** after delivery.
 _Avoid_: Bill, payment request
 
 **Customer**:
-A person or organization that places orders.
+A person or organization that places an **Order**.
 _Avoid_: Client, buyer, account
 ```
 
@@ -26,6 +26,7 @@ _Avoid_: Client, buyer, account
 
 - **做出明确取舍。** 同一概念存在多个词语时，选择最合适的一个，并把其他词列在 `_Avoid_` 下。
 - **保持定义紧凑。** 最多一到两句话。定义它“是什么”，而不是它“做什么”。
+- **加粗定义中提及的其他词条。** 提到另一词条时，写作 `**Order**` 这样的形式，并在同一句中说明两个概念的关系。
 - **只收录此项目上下文特有的术语。** 通用编程概念（超时、错误类型、工具模式）不属于这里，即使项目大量使用它们也是如此。添加术语前先问：这是该上下文独有的概念，还是一般编程概念？只有前者应当收录。
 - **出现自然聚类时按子标题分组。** 如果所有术语都属于一个连贯领域，使用扁平列表也可以。
 

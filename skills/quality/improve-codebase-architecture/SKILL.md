@@ -60,9 +60,9 @@ description: "扫描 codebase 的 deepening opportunities，生成可视化 HTML
 
 ### 3. 追问循环（Grilling loop）
 
-用户选定候选项后，调用 Skill 工具加载“grilling”，与用户一起沿决策树逐步深入：约束、依赖、深化后模块的形态、接缝之后放什么，以及哪些测试能够保留。
+用户选定候选项后，分别调用两次 Skill 工具，加载“grilling”和“domain-modeling”。与用户一起沿决策树逐步深入，讨论约束、依赖、深化后模块的形态、接缝之后放什么，以及哪些测试能够保留。
 
-决策形成时就地处理副作用；调用 Skill 工具加载“domain-modeling”，在推进过程中持续更新领域模型：
+决策形成时，随讨论处理以下事项：
 
 - **要用 `GLOSSARY.md` 中不存在的概念命名深化后的模块？**将该术语添加到 `GLOSSARY.md`。如果文件不存在，就在此时按需创建。
 - **在对话中磨砺了一个模糊术语？**立即更新 `GLOSSARY.md`。

@@ -58,10 +58,6 @@
       "required_english_terms": ["Good and Bad Tests", "Integration-style", "Implementation-detail tests", "Tautological tests", "Red flags"]
     },
     {
-      "path": "knowledge/teach/GLOSSARY-FORMAT.md",
-      "required_english_terms": ["GLOSSARY.md", "Structure", "Rules", "Avoid"]
-    },
-    {
       "path": "knowledge/teach/LEARNING-RECORD-FORMAT.md",
       "required_english_terms": ["Learning Record Format", "zone of proximal development", "Evidence", "Implications", "Supersession"]
     },

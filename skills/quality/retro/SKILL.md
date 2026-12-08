@@ -7,7 +7,7 @@ description: "对编码会话进行 retrospective，提出智能体 environment�
 
 ## 步骤（Steps）
 
-1. 调用 Skill 工具加载 `writing-for-agents`，获取写作风格指南。
+1. 调用 Skill 工具加载 `writing-for-agents`，获取智能体指引文件（steering files）的写作指南。
 
 2. 阅读用户指定会话的一手来源，可能需要搜索本机会话日志。用户没有指定时，默认复盘当前会话。
 

@@ -61,14 +61,14 @@
     },
     {
       "name": "code-review",
-      "source_body_sha256": "e1b0ac9a379ee322332a45dbcc929e58fbeabeb9ad3e31453d45a122dd01205d",
+      "source_body_sha256": "2ebbbc69e9287389e763a5506c05a94435fc8818ab9d4ee1de3864670754c77e",
       "fenced_code_sha256": [],
       "inline_code": [
-        "HEAD",
         "/setup-matt-pocock-skills",
         "main",
         "HEAD~5",
-        "git diff <fixed-point>...HEAD",
+        "git diff --merge-base <fixed-point>",
+        "git ls-files --others --exclude-standard",
         "git log <fixed-point>..HEAD --oneline",
         "git rev-parse <fixed-point>",
         "#123",
@@ -220,7 +220,7 @@
     },
     {
       "name": "domain-modeling",
-      "source_body_sha256": "89fe9ba785772fcc7032e216316922d35b5e48086d63efd1fcaf8f350e5b31d2",
+      "source_body_sha256": "2f9b2e6dc48306f0b46a985a628ffec97f14cdd7a4a647dd046986c329a5ef22",
       "fenced_code_sha256": [
         "d3dd7aed882dc2babf48a70308c72a71076ea78a0888ebe9da0f333790bf4d88",
         "a377c30dd5a04bba4ff53e43fd7eabd25315fadf462cac35e9897c63d2ed17b8"
@@ -237,6 +237,7 @@
       ],
       "skill_invocations": [],
       "link_targets": [
+        "https://martinfowler.com/bliki/BoundedContext.html",
         "./GLOSSARY-FORMAT.md",
         "./ADR-FORMAT.md"
       ],
@@ -264,7 +265,7 @@
     },
     {
       "name": "grilling",
-      "source_body_sha256": "e859b47f7da81db871518bce84dbb329b6e601de3a2fabf2f0669de134662af4",
+      "source_body_sha256": "b2ff30d3c4f330791f2a5e15177eb2dcfd09702d9e86be71915011655888143e",
       "fenced_code_sha256": [
         "344e67b727ffe7f483619891dae554667c5159d3139a4cc0c38266876255c4e4"
       ],
@@ -311,7 +312,7 @@
     },
     {
       "name": "handoff",
-      "source_body_sha256": "b29b7dee6162601ec95e40e725ce0b55ae971501a7110969bbca423e1e597156",
+      "source_body_sha256": "49a14b67ad61cbbac0a06f42214819ad1aa195ef7a205c2f72bdbf8f08efd0a0",
       "fenced_code_sha256": [],
       "inline_code": [
         "$TMPDIR",
@@ -331,23 +332,8 @@
       "italic_asterisk_count": 0
     },
     {
-      "name": "implement",
-      "source_body_sha256": "36a7e5b75db7847b080f4d2e175683de6addf06103108d41245b815b5ce209a7",
-      "fenced_code_sha256": [],
-      "inline_code": [],
-      "skill_invocations": [],
-      "link_targets": [],
-      "heading_levels": [],
-      "list_markers": [],
-      "html_comments": [],
-      "html_tags": [],
-      "strong_marker_count": 0,
-      "italic_marker_count": 0,
-      "italic_asterisk_count": 0
-    },
-    {
       "name": "implement-spec",
-      "source_body_sha256": "23d568158abaf933565f79f489d606a01c1d584a7decb336ac82dfe571658a2d",
+      "source_body_sha256": "78178d737a9c4c927ec8484537fdfaa1e4ca336aae06e2248a39521a56949faf",
       "fenced_code_sha256": [],
       "inline_code": [
         "/setup-matt-pocock-skills",
@@ -383,7 +369,7 @@
     },
     {
       "name": "improve-codebase-architecture",
-      "source_body_sha256": "2276dc6f73a86c9c6d8ec8f17dd034d427c581757d7b215bfb2e5ffceb8ff274",
+      "source_body_sha256": "4377c7d965e48d022f77f8364bb9534f51ea62e61b0484714a1bba08aa260e20",
       "fenced_code_sha256": [],
       "inline_code": [
         "GLOSSARY.md",
@@ -500,7 +486,7 @@
     },
     {
       "name": "prototype",
-      "source_body_sha256": "11ed81ec2d0cbf38606ab6776fb0e615b8bc9f4e02aa0d5e5fc3b87db718af80",
+      "source_body_sha256": "8defe7da9871f4955a71c656511f16aaa5e0b2c272959975f7dcfb53b229bc57",
       "fenced_code_sha256": [],
       "inline_code": [
         "pnpm <name>",
@@ -558,7 +544,7 @@
     },
     {
       "name": "retro",
-      "source_body_sha256": "1e95a44a76bc43bf52bcb2bc31a2ce61be3eb1a33ef9f85279b8775435ab64fd",
+      "source_body_sha256": "98aa6f168ec0bfa9f117265205bc899cfc5897c5663e0209ae73a85c8c6de95d",
       "fenced_code_sha256": [],
       "inline_code": [
         "writing-for-agents",
@@ -606,7 +592,7 @@
     },
     {
       "name": "setup-matt-pocock-skills",
-      "source_body_sha256": "1a1b6a6757c48a47d51bd72c8f967fcb65a4ef86fad9f940bf603e75c0a3b284",
+      "source_body_sha256": "09782ecc3dedf47168e1bc3f5f95850d54152670480acb7c981b257b8132a6a2",
       "fenced_code_sha256": [
         "ae3b0576b6c75d6417b261cadae514404614c1a166fc778464858852b271e246"
       ],
@@ -631,11 +617,6 @@
         "triage",
         "triage",
         "triage",
-        "pnpm-workspace.yaml",
-        "workspaces",
-        "package.json",
-        "packages/*",
-        "src/",
         "triage",
         "to-tickets",
         "triage",
@@ -679,6 +660,8 @@
         "AGENTS.md",
         "CLAUDE.md",
         "## Agent skills",
+        "### Issue tracker",
+        "pr",
         "### Triage labels",
         "docs/agents/triage-labels.md",
         "triage",
@@ -697,6 +680,7 @@
         "/domain"
       ],
       "link_targets": [
+        "https://martinfowler.com/bliki/BoundedContext.html",
         "https://gitlab.com/gitlab-org/cli",
         "./issue-tracker-github.md",
         "./issue-tracker-gitlab.md",
@@ -1040,7 +1024,7 @@
     },
     {
       "name": "wayfinder",
-      "source_body_sha256": "b7c07a47f2ee38565bc5be69e9b1c5fc33276c58b67879bcec31971aa4e60539",
+      "source_body_sha256": "57202c8b3ca9b3dc4d7774bd1597e1c2c9baaf18c85bfd6a1309998ab0f21cdd",
       "fenced_code_sha256": [
         "f777a97a213392fb012b3f450ecbac9411d29e210648ecf249f8afbac853d8f3",
         "8ba951a7eb6f0f41edec177a53f870c35ffb7fd107de754e17cb9d3d77f9d7b8"
@@ -1380,41 +1364,8 @@
       "italic_asterisk_count": 0
     },
     {
-      "path": "knowledge/teach/GLOSSARY-FORMAT.md",
-      "source_body_sha256": "9b99859ec28437668130d8f2ce5a342938970f8a1ed4fd38c3eab4f4b5fff210",
-      "fenced_code_sha256": [
-        "99fc779566c3c451198540a97c2a3ee06164907e23ee208cf26efac7f25e57df"
-      ],
-      "inline_code": [
-        "GLOSSARY.md",
-        "## Anatomy",
-        "## Programming"
-      ],
-      "skill_invocations": [],
-      "link_targets": [],
-      "heading_levels": [
-        1,
-        2,
-        2
-      ],
-      "list_markers": [
-        "-",
-        "-",
-        "-",
-        "-",
-        "-",
-        "-",
-        "-"
-      ],
-      "html_comments": [],
-      "html_tags": [],
-      "strong_marker_count": 14,
-      "italic_marker_count": 0,
-      "italic_asterisk_count": 0
-    },
-    {
       "path": "knowledge/teach/LEARNING-RECORD-FORMAT.md",
-      "source_body_sha256": "701fa34b6748aa89e6c960ffb815257f481a7d77fb2900f9028f7edf3fdd6052",
+      "source_body_sha256": "30873a44cb8cb5475617b166b0c9dbdc0bdb146289c6f273d9b3338ed5bacddf",
       "fenced_code_sha256": [
         "761079940528f401b280dbc95305fe97a77ee35993f1bee790da65306558e369"
       ],
@@ -1448,7 +1399,6 @@
         "2.",
         "3.",
         "4.",
-        "-",
         "-",
         "-"
       ],
@@ -1630,7 +1580,7 @@
     },
     {
       "path": "planning/domain-modeling/ADR-FORMAT.md",
-      "source_body_sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
+      "source_body_sha256": "76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4",
       "fenced_code_sha256": [
         "e3d34c5babc6b1bf126af37ad7928e2c3183ed1ea37445f49fddec52f0c328d0"
       ],
@@ -1639,7 +1589,6 @@
         "0001-slug.md",
         "0002-slug.md",
         "docs/adr/",
-        "proposed | accepted | deprecated | superseded by ADR-NNNN",
         "docs/adr/"
       ],
       "skill_invocations": [],
@@ -1650,10 +1599,10 @@
         2,
         2,
         2,
+        2,
         3
       ],
       "list_markers": [
-        "-",
         "-",
         "-",
         "1.",
@@ -1669,19 +1618,20 @@
       ],
       "html_comments": [],
       "html_tags": [],
-      "strong_marker_count": 26,
-      "italic_marker_count": 0,
+      "strong_marker_count": 24,
+      "italic_marker_count": 2,
       "italic_asterisk_count": 2
     },
     {
       "path": "planning/domain-modeling/GLOSSARY-FORMAT.md",
-      "source_body_sha256": "21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801",
+      "source_body_sha256": "479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6",
       "fenced_code_sha256": [
-        "e6192b2fe1ce792ed40d9830e04d97c643d1311577b96046d01fc596b826561b",
+        "c612f84a28ff717997311e49c95345e4288d77403f02940aa767c7a80307b1eb",
         "6a310bee2292e0ffdb9ad992d65874eba671d4d9bbc6e21daf0559dc684d8c56"
       ],
       "inline_code": [
         "_Avoid_",
+        "**Order**",
         "GLOSSARY.md",
         "GLOSSARY-MAP.md",
         "GLOSSARY-MAP.md",
@@ -1703,11 +1653,12 @@
         "-",
         "-",
         "-",
+        "-",
         "-"
       ],
       "html_comments": [],
       "html_tags": [],
-      "strong_marker_count": 12,
+      "strong_marker_count": 16,
       "italic_marker_count": 1,
       "italic_asterisk_count": 0
     },
@@ -1865,7 +1816,7 @@
     },
     {
       "path": "workflow/setup-matt-pocock-skills/issue-tracker-github.md",
-      "source_body_sha256": "6fdb3e9b00b7b0b115ecac3b1c00e3790f637f190abf598815368722c0a94692",
+      "source_body_sha256": "e1e8bb49fbc9db7b4d469e5b92bc8cdac9fff16829cbbd5c2f6b59b97792de54",
       "fenced_code_sha256": [],
       "inline_code": [
         "gh",
@@ -1930,7 +1881,7 @@
         "prototype",
         "grilling",
         "task",
-        "gh issue list --state open",
+        "gh api --paginate repos/{owner}/{repo}/issues/<map>/sub_issues --jq '.[] | select(.state == \"open\" and (.assignees | length) == 0 and .issue_dependencies_summary.blocked_by == 0) | \"#\\(.number) \\(.title)\"'",
         "Blocked by",
         "gh issue edit <n> --add-assignee @me",
         "gh issue comment <n> --body \"<answer>\"",
@@ -1945,7 +1896,9 @@
         "/issues",
         "/triage",
         "/pulls",
-        "/wayfinder"
+        "/wayfinder",
+        "/issues",
+        "/sub"
       ],
       "link_targets": [],
       "heading_levels": [
@@ -2014,13 +1967,14 @@
         "<number>",
         "<map>",
         "<type>",
+        "<map>",
         "<n>",
         "<n>",
         "<answer>",
         "<n>"
       ],
-      "strong_marker_count": 56,
-      "italic_marker_count": 6,
+      "strong_marker_count": 54,
+      "italic_marker_count": 8,
       "italic_asterisk_count": 0
     },
     {

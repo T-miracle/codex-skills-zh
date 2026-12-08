@@ -3,7 +3,7 @@ name: code-review
 description: "从固定点（commit、branch、tag 或 merge-base）开始，沿 Standards（是否遵守仓库规范）与 Spec（是否符合 issue/spec）两条轴审查变更，并由并行 sub-agents 分别报告；当用户要审查分支、PR、进行中变更，或要求 review since X 时使用。"
 ---
 
-沿两个轴审查 `HEAD` 与用户提供的固定点（fixed point）之间的差异：
+沿两个轴审查用户提供的固定点（fixed point）以来的改动：
 
 - **规范（Standards）**：代码是否符合本仓库记录的编码规范？
 - **规格（Spec）**：代码是否忠实实现了来源议题或规格？
@@ -18,9 +18,9 @@ description: "从固定点（commit、branch、tag 或 merge-base）开始，沿
 
 用户指定的内容就是固定点：可以是提交 SHA、分支名、标签、`main`、`HEAD~5` 等。如果用户没有指定，就询问用户。
 
-一次性记录差异命令：`git diff <fixed-point>...HEAD`（三个点，因此比较基于 merge-base）。同时通过 `git log <fixed-point>..HEAD --oneline` 记录提交列表。
+用 `git diff --merge-base <fixed-point>` 读取已跟踪文件的改动，涵盖已提交、已暂存和未暂存的内容。用 `git ls-files --others --exclude-standard` 列出未跟踪文件，并读取这些文件的内容纳入审查。用 `git log <fixed-point>..HEAD --oneline` 记录提交列表。
 
-继续之前，确认固定点能够解析（`git rev-parse <fixed-point>`），并且差异不为空。无效引用或空差异应当在此处失败：不要等到两个并行子智能体内部才失败。
+继续之前，用 `git rev-parse <fixed-point>` 确认固定点能解析，再确认差异或未跟踪文件至少有一项。固定点无效或两者都为空时，在启动子智能体之前结束审查。
 
 ### 2. 确定规格来源
 
@@ -61,13 +61,13 @@ description: "从固定点（commit、branch、tag 或 merge-base）开始，沿
 
 **规范子智能体提示（Standards sub-agent prompt）**：包括：
 
-- 完整差异命令和提交列表。
+- 查看差异和列出未跟踪文件的两条命令，以及提交列表。
 - 第 3 步找到的规范来源文件列表，**再加上完整粘贴的第 3 步坏味道基线**：子智能体无法通过其他方式访问该基线。
 - 简要任务：“按相关文件或冲突块报告：(a) 差异中每一处违反已记录规范的位置，并引用规范（文件 + 规则）；(b) 发现的任何基线坏味道，写明其名称并引用冲突块。区分硬性违规和判断性结论：违反已记录规范可以是硬性违规，但基线坏味道始终属于判断性结论，且已记录的仓库规范优先于基线。跳过工具已经强制执行的事项。控制在 400 词以内。”
 
 **规格子智能体提示（Spec sub-agent prompt）**：包括：
 
-- 差异命令和提交列表。
+- 查看差异和列出未跟踪文件的两条命令，以及提交列表。
 - 规格的路径或已获取的内容。
 - 简要任务：“报告：(a) 规格要求但缺失或只完成一部分的需求；(b) 差异中未经要求的行为（范围蔓延，scope creep）；(c) 看似已经实现但实现方式似乎错误的需求。每项发现都引用对应的规格行。控制在 400 词以内。”
 
