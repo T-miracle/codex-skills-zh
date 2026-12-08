@@ -340,6 +340,27 @@
       ]
     },
     {
+      "name": "modern-web-guidance",
+      "positive_zh": [
+        "给设置弹窗加上打开和关闭动画，并在关闭后把键盘焦点还给触发按钮。",
+        "盘点前端目录里的旧网页写法，列出可以采用原生浏览器能力的地方。"
+      ],
+      "positive_en": [
+        "Make this data table readable on narrow screens while preserving navigation for screen reader users."
+      ],
+      "positive_mixed": [
+        "让 Vue 卡片根据自身宽度调整布局，并按项目的 Baseline 目标判断 container queries 是否需要降级。"
+      ],
+      "negative": [
+        "给订单列表的后端 SQL 查询加一个索引。",
+        "把 Vite 的构建产物目录改成 dist/app。",
+        "仅把保存按钮上的文案改成“提交”。"
+      ],
+      "explicit": [
+        "$modern-web-guidance 帮我查找弹窗退出动画的指南，并解释浏览器兼容方案。"
+      ]
+    },
+    {
       "name": "organizing-frontend-components",
       "positive_zh": [
         "把这个订单页面统一改成组件名目录、index 入口和递归 components 结构。",

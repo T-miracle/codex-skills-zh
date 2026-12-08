@@ -1,0 +1,7 @@
+interface:
+  display_name: "现代 Web 开发指南"
+  short_description: "检索现代 Web 平台指南，按目标浏览器选择交互、布局和降级方案"
+  default_prompt: "使用 $modern-web-guidance 为这个弹窗选择原生实现，并检查键盘交互和浏览器兼容性。"
+
+policy:
+  allow_implicit_invocation: true

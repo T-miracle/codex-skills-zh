@@ -13,6 +13,21 @@
       "label": "Self-authored skills in this collection"
     },
     {
+      "id": "googlechrome-modern-web-guidance",
+      "kind": "github",
+      "repository": "GoogleChrome/modern-web-guidance",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance",
+      "default_ref": "main",
+      "license": "Apache-2.0",
+      "license_file": "THIRD_PARTY_LICENSES/googlechrome-modern-web-guidance-LICENSE",
+      "baseline": {
+        "type": "reviewed-github-commit",
+        "captured_on": "2026-12-04",
+        "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+        "note": "Reviewed the core skill and npm release 1.0.3. The Chinese adaptation pins the CLI version and retrieves guides from the published package."
+      }
+    },
+    {
       "id": "mattpocock-skills",
       "kind": "github",
       "repository": "mattpocock/skills",
@@ -178,6 +193,16 @@
       "source_id": "local",
       "translation_contract": false,
       "allow_implicit_invocation": true
+    },
+    {
+      "name": "modern-web-guidance",
+      "category": "development",
+      "source_id": "googlechrome-modern-web-guidance",
+      "source_path": "skills/modern-web-guidance",
+      "translation_contract": false,
+      "allow_implicit_invocation": true,
+      "required_english_terms": ["modern web development", "Baseline", "search", "retrieve", "legacy-scan"],
+      "baseline_skill_sha256": "5c22f24b1d786f49f335606f7fcaa8dbb1fad73b15cc8f919e050601709ad1f9"
     },
     {
       "name": "organizing-frontend-components",
