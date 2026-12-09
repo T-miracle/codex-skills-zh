@@ -361,6 +361,30 @@
       ]
     },
     {
+      "name": "normalizing-terminology",
+      "positive_zh": [
+        "编辑器窗口上面那排文件名太挤了，帮我调整一下。",
+        "左边显示文件夹的那块再宽一点，文字输入位置那个小方块也调亮一些。",
+        "这张照片的四个角变暗一点，主体保持不变。"
+      ],
+      "positive_en": [
+        "The row of file names across the top of this editor is too cramped. Please give them more space.",
+        "Darken the four corners of this photo while keeping the subject unchanged."
+      ],
+      "positive_mixed": [
+        "editor 里左边显示文件夹的那块太窄，请加宽一点。",
+        "网页 textarea 右下角那个用鼠标拖着改变输入框大小的小角，能隐藏吗？"
+      ],
+      "negative": [
+        "早上好。",
+        "缓冲区标签栏使用对称水平内边距。",
+        "逐字输出引号内的原文，不作解释：窗口上面那排文件名。"
+      ],
+      "explicit": [
+        "$normalizing-terminology 我会用口语描述事物，请在后续回复中自然使用对应专业术语并加粗。"
+      ]
+    },
+    {
       "name": "organizing-frontend-components",
       "positive_zh": [
         "把这个订单页面统一改成组件名目录、index 入口和递归 components 结构。",

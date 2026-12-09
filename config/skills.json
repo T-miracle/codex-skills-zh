@@ -205,6 +205,14 @@
       "baseline_skill_sha256": "5c22f24b1d786f49f335606f7fcaa8dbb1fad73b15cc8f919e050601709ad1f9"
     },
     {
+      "name": "normalizing-terminology",
+      "category": "workflow",
+      "source_id": "local",
+      "translation_contract": false,
+      "allow_implicit_invocation": true,
+      "required_english_terms": ["terminology normalization"]
+    },
+    {
       "name": "organizing-frontend-components",
       "category": "development",
       "source_id": "local",

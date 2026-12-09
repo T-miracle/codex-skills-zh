@@ -1,0 +1,7 @@
+interface:
+  display_name: "术语规范化"
+  short_description: "将用户的口语描述映射为准确专业术语，并在后续回复中自然使用和加粗"
+  default_prompt: "使用 $normalizing-terminology 理解我用口语描述的事物，在回答原问题时自然采用准确的专业术语并加粗，对不明确的指代先简短确认。"
+
+policy:
+  allow_implicit_invocation: true
