@@ -147,6 +147,6 @@ done
 
 ## 许可证
 
-仓库自行编写的新增内容使用 MIT License。外部技能继续遵循各自来源许可证，并按来源
+仓库自行编写的新增内容使用 [MITNC-1.0](LICENSE)。外部技能继续遵循各自来源许可证，并按来源
 记录在 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) 和
 `THIRD_PARTY_LICENSES/` 中。
