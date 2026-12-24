@@ -1,0 +1,7 @@
+interface:
+  display_name: "Archify 交互架构图"
+  short_description: "从项目源码和需求文档梳理模块职责、业务流程与依赖，生成交互图"
+  default_prompt: "使用 $archify 结合当前项目源码和需求文档生成可交互的功能架构图，区分已实现功能与规划，并保留 JSON 源稿。"
+
+policy:
+  allow_implicit_invocation: true

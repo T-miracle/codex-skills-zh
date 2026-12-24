@@ -3,6 +3,23 @@
 本文件记录当前集合实际收录的外部内容。自编内容适用本仓库的 [`LICENSE`](LICENSE)。
 引入其他来源时，应增加来源记录并保存许可证或其他必要授权说明。
 
+## tt-a1i/archify
+
+本仓库于 2026-12-24 审阅并收录来自 `main` 提交
+[`bca5338f3ebe355b2c99fa9d6012dd661fe83450`](https://github.com/tt-a1i/archify/commit/bca5338f3ebe355b2c99fa9d6012dd661fe83450)
+的 Archify 3.4.0 主 Skill。按上游运行包的范围收录 CLI、渲染器、schema、示例及其依赖。
+仅登记 `archify`，同仓库的独立 Skill `archify-pr` 未收录。
+
+本地改编 `SKILL.md`、补充 Codex 调用策略和用例，增加代码与需求并读的取证方式，
+将说明页改为按需生成。运行文件和配套参考资料保留上游内容。
+
+当前上游软件采用 Apache License 2.0，保留历史 MIT 授权及原始署名。
+随运行包保留字体、图标和其他第三方组件的原始许可及声明。
+[Apache-2.0 许可证](THIRD_PARTY_LICENSES/tt-a1i-archify-LICENSE) ·
+[历史 MIT 许可证](THIRD_PARTY_LICENSES/tt-a1i-archify-LICENSE-MIT) ·
+[上游 NOTICE](skills/planning/archify/NOTICE) ·
+[上游第三方声明](skills/planning/archify/THIRD_PARTY_NOTICES.md)
+
 ## GoogleChrome/modern-web-guidance
 
 本仓库于 2026-12-04 依据 `main` 的提交 `9eb7c2884b645e85d6da1731fcaa96f5146f01a6`

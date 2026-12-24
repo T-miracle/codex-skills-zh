@@ -13,6 +13,21 @@
       "label": "Self-authored skills in this collection"
     },
     {
+      "id": "tt-a1i-archify",
+      "kind": "github",
+      "repository": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "default_ref": "main",
+      "license": "Apache-2.0",
+      "license_file": "THIRD_PARTY_LICENSES/tt-a1i-archify-LICENSE",
+      "baseline": {
+        "type": "reviewed-github-commit",
+        "captured_on": "2026-12-24",
+        "commit": "bca5338f3ebe355b2c99fa9d6012dd661fe83450",
+        "note": "Reviewed the 3.4.0 main Skill and its bundled runtime. The Chinese entry adapts repository evidence, artifact selection, and Codex invocation. The archify-pr companion is outside this adoption."
+      }
+    },
+    {
       "id": "googlechrome-modern-web-guidance",
       "kind": "github",
       "repository": "GoogleChrome/modern-web-guidance",
@@ -44,6 +59,16 @@
     }
   ],
   "skills": [
+    {
+      "name": "archify",
+      "category": "planning",
+      "source_id": "tt-a1i-archify",
+      "source_path": "archify",
+      "translation_contract": false,
+      "allow_implicit_invocation": true,
+      "required_english_terms": ["interactive architecture diagram", "workflow diagram"],
+      "baseline_skill_sha256": "561dcb092a274c83dc6c9b09d4332436215676f467981154265223b36d22b254"
+    },
     {
       "name": "ask-matt",
       "category": "workflow",

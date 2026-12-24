@@ -2,6 +2,25 @@
   "schema_version": 1,
   "skills": [
     {
+      "name": "archify",
+      "positive_zh": [
+        "结合项目代码和需求文档，画一张可点击的功能架构图，标明哪些模块已经实现。"
+      ],
+      "positive_en": [
+        "Generate an interactive architecture diagram from the repository and the product specification, with upstream and downstream navigation."
+      ],
+      "positive_mixed": [
+        "把这份 Mermaid 转成可点击的 workflow diagram，并保留 JSON 源稿。"
+      ],
+      "negative": [
+        "用几句话说明当前项目的模块职责，只要文字。",
+        "检查这次 PR 有没有回归，给出审查意见。"
+      ],
+      "explicit": [
+        "$archify 根据当前仓库和需求文档生成一张可交互的功能架构图。"
+      ]
+    },
+    {
       "name": "ask-matt",
       "positive_zh": [
         "我不确定这个需求应该使用哪个技能或工作流程。"

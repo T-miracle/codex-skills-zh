@@ -1,0 +1,8 @@
+# Keep the vendored runtime's byte-sensitive text artifacts consistent across checkouts.
+* text=auto eol=lf
+
+# Preserve the reviewed upstream files byte for byte.
+assets/template.html whitespace=-blank-at-eol
+modules/code-analysis/vendor/deps.cjs whitespace=-blank-at-eol
+modules/code-analysis/vendor/typescript.cjs whitespace=-blank-at-eol
+renderers/architecture/structured-subtree-candidates.mjs whitespace=-blank-at-eof
