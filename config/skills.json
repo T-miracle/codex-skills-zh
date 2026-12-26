@@ -132,7 +132,7 @@
       "source_id": "local",
       "translation_contract": false,
       "allow_implicit_invocation": true,
-      "required_english_terms": ["plan execution", "grill-me", "to-spec", "to-tickets", "implement", "implement-spec"]
+      "required_english_terms": ["plan execution", "grill-me", "to-spec", "to-tickets", "implement", "implement-spec", "tdd", "code-review", "Not yet specified"]
     },
     {
       "name": "git-commit",

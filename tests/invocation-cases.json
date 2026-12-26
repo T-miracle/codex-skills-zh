@@ -145,7 +145,8 @@
         "刚才的访谈已收敛，项目已有打开能力，请按合适的流程实现启动时的项目选择界面。",
         "需求已经确认，三个交付项只能依次完成，请决定如何拆分并推进实现。",
         "访谈结论已有规格和工单，依赖解除后可以并行，请复用它们并开始实施。",
-        "按已经讨论清楚的计划开始实施，自动选择流程；本轮不允许 Git 提交。"
+        "按已经讨论清楚的计划开始实施，自动选择流程；本轮不允许 Git 提交。",
+        "访谈已结束，按确认的方案顺序完成两张工单，每张都要审查，保留我原来的修改。"
       ],
       "positive_en": [
         "The grill-me discussion is settled. Choose whether we need a spec or tickets, then execute the appropriate implementation workflow.",
@@ -153,7 +154,8 @@
       ],
       "positive_mixed": [
         "grill-me 已确认方案，请按 task dependencies 和并行收益选择 to-spec、to-tickets、implement 或 implement-spec，然后执行。",
-        "我们已有 approved spec，访谈也结束了，请判断 tickets 是否必要并开始实现。"
+        "我们已有 approved spec，访谈也结束了，请判断 tickets 是否必要并开始实现。",
+        "grill-me 已确认方案，请接着执行，沿用本次会话起点做 code-review，覆盖已有提交和未提交的工作。"
       ],
       "negative": [
         "解释 to-spec 和 to-tickets 的区别，不需要操作项目。",
@@ -161,10 +163,12 @@
         "继续追问我的方案，关键状态规则还没有确定。",
         "计划已经讨论结束，今天先到这里，不要实施。",
         "只把讨论整理成规格，暂时不要写代码。",
-        "只把规格拆成工单，不要进入实施。"
+        "只把规格拆成工单，不要进入实施。",
+        "只审查本次会话以来的所有提交和未提交改动，不要继续实施。"
       ],
       "explicit": [
-        "$execute-plan 根据刚才确认的计划自动选择流程，简短解释后执行。"
+        "$execute-plan 根据刚才确认的计划自动选择流程，简短解释后执行。",
+        "$execute-plan 方案已确认，先核实地图里遗留的事实，再执行并测试，未授权提交。"
       ]
     },
     {
