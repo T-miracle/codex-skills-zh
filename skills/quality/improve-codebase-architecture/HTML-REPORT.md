@@ -39,7 +39,7 @@
 
 ## 候选项卡片（Candidate card）
 
-图示承担主要表达任务。文字应少而平实，并自然使用 `/codebase-design` 技能中的术语表词汇。
+以图示为主，文字简洁平实，自然使用 `codebase-design` 技能的术语表。
 
 每个候选项使用一个 `<article>`：
 
@@ -105,7 +105,7 @@
 
 ## 语气（Tone）
 
-使用简明、精炼的英语：但架构名词和动词必须直接取自 `/codebase-design` 技能。不能以追求简洁为借口发生术语漂移。
+使用简明、精炼的英语，架构名词和动词必须直接取自 `codebase-design` 技能。精简文字时仍要保持术语一致。
 
 **必须原样使用（Use exactly）：** module、interface、implementation、depth、deep、shallow、seam、adapter、leverage、locality。
 
@@ -120,4 +120,4 @@
 
 **收益项目符号（Wins bullets）**应使用术语表词汇命名收益：*“locality: bugs concentrate in one module”*、*“leverage: one interface, N call sites”*、*“interface shrinks; implementation absorbs the wrappers”*。不要写*“easier to maintain”*或*“cleaner code”*：这些表达不在术语表中，不应出现。
 
-不要含糊其辞，不要铺垫，也不要写“it's worth noting that…”。一句话能改成项目符号，就改成项目符号；一个项目符号能删，就删。如果某个词不在 `/codebase-design` 术语表中，先寻找已有词汇，再考虑创造新词。
+直接写出要点，省去“it's worth noting that…”之类的铺垫。能列成条目的就列成条目，能删的条目就删。如果某个词不在 `codebase-design` 术语表中，先寻找已有词汇，再考虑创造新词。

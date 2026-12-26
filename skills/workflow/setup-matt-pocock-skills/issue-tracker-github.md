@@ -47,4 +47,4 @@ GitHub 的 issue 与 PR 共用同一编号空间，因此单独的 `#42` 可能�
 - **阻塞（Blocking）**：参见约定中的**阻塞（Blocking）**。
 - **前沿查询（Frontier query）**：按地图顺序列出仍开放、无人认领且没有开放阻塞项的子问题，取第一个。`gh api --paginate repos/{owner}/{repo}/issues/<map>/sub_issues --jq '.[] | select(.state == "open" and (.assignees | length) == 0 and .issue_dependencies_summary.blocked_by == 0) | "#\(.number) \(.title)"'`。在 PowerShell 中执行时，用单引号包住整段 API 路径，让花括号原样传给命令。如果不支持子问题，就从地图的任务列表读取子项，并排除已有受理人或 `Blocked by` 行中存在开放 issue 的条目。
 - **认领（Claim）**：`gh issue edit <n> --add-assignee @me`：这是会话中的第一次写操作。
-- **解决（Resolve）**：先运行 `gh issue comment <n> --body "<answer>"`，再运行 `gh issue close <n>`，随后把上下文指针（摘要 + 链接）追加到地图的 Decisions-so-far。
+- **解决（Resolve）**时先运行 `gh issue comment <n> --body "<answer>"`，再运行 `gh issue close <n>`，随后在地图的 `## Decisions so far` 标题下添加上下文指针（摘要和链接）。

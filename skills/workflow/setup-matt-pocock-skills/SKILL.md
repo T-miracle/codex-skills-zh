@@ -21,7 +21,7 @@ description: "为工程 skills 配置当前仓库，包括 issue tracker、triag
 
 - `git remote -v` 和 `.git/config`：这是 GitHub 仓库吗？是哪一个？
 - 仓库根目录的 `AGENTS.md` 和 `CLAUDE.md`：其中是否有文件存在？是否已经包含 `## Agent skills` 章节？
-- 仓库根目录的 `GLOSSARY.md` 和 `GLOSSARY-MAP.md`，以及旧版 `CONTEXT.md` / `CONTEXT-MAP.md`。如果存在旧版文件，提议用 `git mv` 将其改为对应的 `GLOSSARY` 名称，并同步改写 `docs/agents/domain.md` 中的名称。
+- 查看仓库根目录的 `GLOSSARY.md` 和 `GLOSSARY-MAP.md`，以及旧版 `CONTEXT.md` / `CONTEXT-MAP.md`。先确认旧文件的用途。若它是 `CLAUDE.md` 所引用的智能体上下文文件，保留原名。只有确认它是领域词汇表或词汇表映射时，才提议用 `git mv` 将其改为对应的 `GLOSSARY` 名称，并同步更新 `docs/agents/domain.md` 中的引用。
 - `docs/adr/` 和所有 `src/*/docs/adr/` 目录
 - `docs/agents/`：本技能之前生成的内容是否已经存在？
 - `.scratch/`：表示本地 Markdown 议题跟踪器约定可能已经在使用

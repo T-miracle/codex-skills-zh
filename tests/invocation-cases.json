@@ -300,7 +300,8 @@
       ],
       "explicit": [
         "$implement 按照已经确认的spec完成实现。",
-        "$implement #42"
+        "$implement #42",
+        "$implement 接着完成规格，审查本次会话的全部提交和相关未提交改动，暂不提交。"
       ]
     },
     {

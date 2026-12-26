@@ -52,9 +52,9 @@
       "license_file": "THIRD_PARTY_LICENSES/mattpocock-skills-LICENSE",
       "baseline": {
         "type": "reviewed-github-commit",
-        "captured_on": "2026-12-08",
-        "commit": "9169c92c5e536f285f006f878095963b4afc675e",
-        "note": "Reviewed included skills and reference files on main at this commit; raw Git UTF-8/LF bytes underpin hashes and translation contracts. Local ask-matt routing, to-tickets mode selection, implement review-before-commit order and wait-what language behavior are retained; upstream distribution policies and uncollected skills are outside this adoption."
+        "captured_on": "2026-12-26",
+        "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+        "note": "Reviewed the included skills and references on main using raw UTF-8/LF files. Retained local ask-matt routing, to-tickets mode selection and wait-what language behavior. The local implement workflow reviews session commits and pending changes before any authorized commit."
       }
     }
   ],
@@ -77,7 +77,7 @@
       "translation_contract": false,
       "allow_implicit_invocation": false,
       "required_english_terms": ["flow", "main flow", "on-ramps", "smart zone", "blocking edges", "decision tickets"],
-      "baseline_skill_sha256": "7ad2ba121e1778e1901dbeb7da76daed2c640c8c6d08800243a0bd2abe071110"
+      "baseline_skill_sha256": "e2256c5fe1e7a0e674eb7eb3fb5e0c70462d09cfd6ceb3dbe0afcaecc1cdbfbe"
     },
     {
       "name": "codebase-design",
@@ -97,7 +97,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": true,
       "required_english_terms": ["fixed point", "Standards", "Spec", "parallel sub-agents", "smell baseline"],
-      "baseline_skill_sha256": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d"
+      "baseline_skill_sha256": "a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81"
     },
     {
       "name": "diagnosing-bugs",
@@ -123,8 +123,8 @@
       "source_path": "skills/engineering/domain-modeling",
       "translation_contract": true,
       "allow_implicit_invocation": true,
-      "required_english_terms": ["domain model", "canonical term", "stress-test", "Hard to reverse", "Real trade-off"],
-      "baseline_skill_sha256": "d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092"
+      "required_english_terms": ["domain model", "canonical term", "stress-test", "Hard to reverse", "Real trade-off", "Message Action"],
+      "baseline_skill_sha256": "52fa37ac49e192742ebb8b58fae5cc32d06f6a634b02ea6ea546afbd704778a3"
     },
     {
       "name": "execute-plan",
@@ -150,7 +150,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": true,
       "required_english_terms": ["interview", "shared understanding", "design tree", "facts", "decisions", "rounds", "frontier"],
-      "baseline_skill_sha256": "14aa5e1d1e8c7b39d2e6a035a330b704c509304130a9f512c15b64a1b016c8fd"
+      "baseline_skill_sha256": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb"
     },
     {
       "name": "grill-me",
@@ -189,8 +189,8 @@
       "source_path": "skills/engineering/implement",
       "translation_contract": false,
       "allow_implicit_invocation": false,
-      "required_english_terms": ["spec", "tickets", "seams", "typechecking", "full test suite", "code review", "commit"],
-      "baseline_skill_sha256": "2012221c05eab3e98073ef075d67e1e9b34c2319082c79f9048fac519925727c"
+      "required_english_terms": ["spec", "tickets", "seams", "typechecking", "full test suite", "code review", "commit", "fixed point", "code-review"],
+      "baseline_skill_sha256": "8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb"
     },
     {
       "name": "implement-spec",
@@ -210,7 +210,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": false,
       "required_english_terms": ["deepening opportunities", "shallow modules", "deep modules", "testability", "AI-navigability"],
-      "baseline_skill_sha256": "94c7082a62baa44c612e007c2f33d5a2b71a450ee80fe5d137c2bc69ef95fa26"
+      "baseline_skill_sha256": "8617e4fe3fcbf5d5bcdd21999165cf72573c25b61e545779c84acdd76c8309f2"
     },
     {
       "name": "integrating-frontend-apis",
@@ -292,7 +292,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": false,
       "required_english_terms": ["per-repo configuration", "Issue tracker", "Triage labels", "Domain docs", "single-context", "multi-context"],
-      "baseline_skill_sha256": "14c6910d9475413c7f5bc515de24d2e1534b221b0e41ef13cc3fc828b66e43f5"
+      "baseline_skill_sha256": "f127d9014f637ee69c6544477c81835fa675da82490e06aff6d3e6028092cacd"
     },
     {
       "name": "tdd",
@@ -301,8 +301,8 @@
       "source_path": "skills/engineering/tdd",
       "translation_contract": true,
       "allow_implicit_invocation": true,
-      "required_english_terms": ["Test-Driven Development", "red → green loop", "seam", "anti-patterns", "vertical slices", "tracer bullet"],
-      "baseline_skill_sha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0"
+      "required_english_terms": ["Test-Driven Development", "red → green loop", "seam", "anti-patterns", "vertical slices", "tracer bullet", "Mock drift"],
+      "baseline_skill_sha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de"
     },
     {
       "name": "teach",
@@ -312,7 +312,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": false,
       "required_english_terms": ["stateful request", "Knowledge", "Skills", "Wisdom", "zone of proximal development", "feedback loop"],
-      "baseline_skill_sha256": "550482c2d674b085c9043b87bfdc14a8f2ec453c736119e7fcbb1e9332bffeba"
+      "baseline_skill_sha256": "daddaa2b6bfad40135e2b422be1b9a6e8b240552d39177264c56ead9b3284add"
     },
     {
       "name": "to-spec",
@@ -369,7 +369,7 @@
       "translation_contract": true,
       "allow_implicit_invocation": false,
       "required_english_terms": ["destination", "wayfinding", "shared map", "decision tickets", "frontier", "fog of war", "HITL", "AFK"],
-      "baseline_skill_sha256": "5faf3fc7b4beb2db8cf1f9d1e2610225f2d8d3e8fd0a7d47cf5818590ed15827"
+      "baseline_skill_sha256": "b607096a028c2c22e51d332beca34f31ae03c51a52d2e4c6aed3a2e7561ac514"
     },
     {
       "name": "writing-for-agents",

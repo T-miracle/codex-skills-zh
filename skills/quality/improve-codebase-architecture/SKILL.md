@@ -50,7 +50,7 @@ description: "扫描 codebase 的 deepening opportunities，生成可视化 HTML
 
 以**首要建议（Top recommendation）**章节结束报告：说明应当首先处理哪个候选项以及原因。
 
-**领域表述使用 GLOSSARY.md 词汇，架构表述使用 `/codebase-design` 词汇。**如果 `GLOSSARY.md` 定义了 “Order”，就使用“Order 接收模块”，而不是 “FooBarHandler”，也不是 “Order 服务”。
+**用 GLOSSARY.md 中的术语描述领域，用 `codebase-design` 技能中的术语描述架构。**如果 `GLOSSARY.md` 定义了 “Order”，就使用“Order 接收模块”，避免称作 “FooBarHandler” 或 “Order 服务”。
 
 **ADR 冲突（ADR conflicts）**：如果候选项与现有 ADR 冲突，只有在摩擦真实且足以证明值得重新审视 ADR 时才提出。要在卡片中清楚标记（例如警告提示：_“与 ADR-0007 冲突：但值得重新讨论，因为……”_）。不要列出 ADR 所禁止的每一种理论重构。
 

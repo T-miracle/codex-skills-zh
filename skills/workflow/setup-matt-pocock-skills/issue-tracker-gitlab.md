@@ -10,7 +10,7 @@
 - **评论问题（Comment on an issue）**：`glab issue note <number> --message "..."`。GitLab 把评论称为“notes”。
 - **应用／移除标签（Apply / remove labels）**：`glab issue update <number> --label "..."` / `--unlabel "..."`。多个标签可以逗号分隔，也可以重复传入标志。
 - **关闭（Close）**：`glab issue close <number>`。`glab issue close` 不接受关闭评论，因此先用 `glab issue note <number> --message "..."` 发布说明，再关闭问题。
-- **合并请求（Merge requests）**：GitLab 把 PR 称为“merge requests”。使用 `glab mr create`、`glab mr view`、`glab mr note` 等：形式与 `gh pr ...` 相同，只是用 `mr` 代替 `pr`，用 `note`/`--message` 代替 `comment`/`--body`。
+- **合并请求（Merge requests）**是 GitLab 对 PR 的称呼。使用 `glab mr create`、`glab mr view`、`glab mr note create` 等命令。对照 `gh pr ...`，用 `mr` 代替 `pr`，用 `note create --message` 代替 `comment --body`。
 
 从 `git remote -v` 推断仓库：在克隆目录内运行时，`glab` 会自动完成这一步。
 
@@ -22,7 +22,7 @@
 
 - **读取 MR（Read an MR）**：`glab mr view <number> --comments`，并用 `glab mr diff <number>` 获取差异。
 - **列出待分流的外部 MR（List external MRs for triage）**：运行 `glab mr list -O json`，然后只保留作者不是项目成员／所有者的 MR（即贡献者提交的 MR，而不是维护者正在进行的工作）。
-- **评论／加标签／关闭（Comment / label / close）**：`glab mr note`、`glab mr update --label`/`--unlabel`、`glab mr close`。
+- **评论／加标签／关闭（Comment / label / close）**分别使用 `glab mr note create`、`glab mr update --label`/`--unlabel`、`glab mr close`。
 
 与 GitHub 不同，GitLab 分别为 issue 和 MR 编号，因此只要知道维护者指的是哪种入口，`#42` 就没有歧义。
 
@@ -43,4 +43,4 @@
 - **阻塞（Blocking）**：使用 GitLab 的**原生阻塞链接（native blocking link）**：这是规范且在 UI 中可见的表示。把 `/blocked_by #<n>` 快捷操作作为 note 发布（`glab issue note <child> --message "/blocked_by #<blocker>"`），即可添加链接。原生阻塞链接属于 Premium/Ultimate 功能；在免费层级（或功能不可用时），回退到说明顶部的 `Blocked by: #<n>, #<n>` 行。所有阻塞项关闭后，工单即解除阻塞。
 - **前沿查询（Frontier query）**：使用 `glab api projects/:id/issues/<map>/links` 列出地图子项，保留带有 `wayfinder:<type>` 标签的开放 issue；排除存在开放阻塞项：指向开放 issue 的原生 `blocked_by` 链接（`glab api projects/:id/issues/<child-iid>/links`），或 `Blocked by` 行中的开放 issue：或已有受理人的条目；按地图顺序取第一个。
 - **认领（Claim）**：`glab issue update <n> --assignee @me`：这是会话中的第一次写操作。
-- **解决（Resolve）**：先运行 `glab issue note <n> --message "<answer>"`，再运行 `glab issue close <n>`，随后把上下文指针（摘要 + 链接）追加到地图的 Decisions-so-far。
+- **解决（Resolve）**时先运行 `glab issue note <n> --message "<answer>"`，再运行 `glab issue close <n>`，随后在地图的 `## Decisions so far` 标题下添加上下文指针（摘要和链接）。

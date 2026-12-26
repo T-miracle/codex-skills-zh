@@ -31,8 +31,8 @@
 ## mattpocock/skills
 
 当前集合中的 25 个外部 Skill 选自 [`mattpocock/skills`](https://github.com/mattpocock/skills)。
-2026-12-08 审阅并采纳已收录技能及其配套文件在 `main` 的提交
-[`9169c92c5e536f285f006f878095963b4afc675e`](https://github.com/mattpocock/skills/commit/9169c92c5e536f285f006f878095963b4afc675e)。
+2026-12-26 审阅并采纳已收录技能及其配套文件在 `main` 的提交
+[`688f28b1fffc493a91d0d92f4a41ec1a8a853194`](https://github.com/mattpocock/skills/commit/688f28b1fffc493a91d0d92f4a41ec1a8a853194)。
 对应路径和精确原始字节哈希见 [`config/skills.json`](config/skills.json)。原项目由 Matt Pocock
 于 2026 年以 MIT License 发布。
 
@@ -69,9 +69,13 @@
 - 2026-12-08 合入 13 个技能入口及 5 个配套文件的更新，包括未提交改动审查、工单关联规格与父议题标题、
   GitHub 子议题查询、限界上下文布局和教学模板清理。`implement` 保留先审查、获授权后提交的本地顺序，
   因此其 `translation_contract` 改为 `false`。PR 操作及 ADR 清理遵循用户授权和仓库规则。
+- 2026-12-26 更新 10 个入口的来源基线，调整 9 个中文入口和 4 个配套文件。`ask-matt` 已列出三条入口支线，
+  保留原有路由。`implement` 扩大审查范围，覆盖本次会话的相关提交和未提交改动，继续先审查、获授权后提交。
+  其余更新包括模拟行为漂移、访谈事实核查、决策工单依赖、跟踪器模板、术语限定与教学引用。
 
 完整许可证见 [`THIRD_PARTY_LICENSES/mattpocock-skills-LICENSE`](THIRD_PARTY_LICENSES/mattpocock-skills-LICENSE)。
 历史采纳记录见 [10 月 6 日调查](docs/research/mattpocock-skills-upstream-2026-10-06.md)，
-[10 月 15 日调查](docs/research/mattpocock-skills-upstream-2026-10-15.md)和
-[11 月 21 日同步](docs/research/mattpocock-skills-upstream-2026-11-21.md)。
-本次比较及采纳记录见 [12 月 8 日同步](docs/research/mattpocock-skills-upstream-2026-12-08.md)。
+[10 月 15 日调查](docs/research/mattpocock-skills-upstream-2026-10-15.md)，
+[11 月 21 日同步](docs/research/mattpocock-skills-upstream-2026-11-21.md)和
+[12 月 8 日同步](docs/research/mattpocock-skills-upstream-2026-12-08.md)。
+本次比较及采纳记录见 [12 月 26 日同步](docs/research/mattpocock-skills-upstream-2026-12-26.md)。

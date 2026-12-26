@@ -61,7 +61,7 @@
     },
     {
       "name": "code-review",
-      "source_body_sha256": "2ebbbc69e9287389e763a5506c05a94435fc8818ab9d4ee1de3864670754c77e",
+      "source_body_sha256": "6544bbdc0f3d3a57e875c09d5cc72201f5e11187eebbb4b8c86b22f0a4f2a69a",
       "fenced_code_sha256": [],
       "inline_code": [
         "/setup-matt-pocock-skills",
@@ -220,7 +220,7 @@
     },
     {
       "name": "domain-modeling",
-      "source_body_sha256": "2f9b2e6dc48306f0b46a985a628ffec97f14cdd7a4a647dd046986c329a5ef22",
+      "source_body_sha256": "087501d5034be80ace38b7b0b068a5755e3484641df0147b6168e46e87e657a7",
       "fenced_code_sha256": [
         "d3dd7aed882dc2babf48a70308c72a71076ea78a0888ebe9da0f333790bf4d88",
         "a377c30dd5a04bba4ff53e43fd7eabd25315fadf462cac35e9897c63d2ed17b8"
@@ -250,6 +250,7 @@
         3,
         3,
         3,
+        3,
         3
       ],
       "list_markers": [
@@ -259,13 +260,13 @@
       ],
       "html_comments": [],
       "html_tags": [],
-      "strong_marker_count": 6,
+      "strong_marker_count": 14,
       "italic_marker_count": 0,
       "italic_asterisk_count": 2
     },
     {
       "name": "grilling",
-      "source_body_sha256": "b2ff30d3c4f330791f2a5e15177eb2dcfd09702d9e86be71915011655888143e",
+      "source_body_sha256": "4c5c93f6cff6445ffea2fc5f4c21c6dae8102cd1fb14f7cf3cdbc6d2781f103f",
       "fenced_code_sha256": [
         "344e67b727ffe7f483619891dae554667c5159d3139a4cc0c38266876255c4e4"
       ],
@@ -369,7 +370,7 @@
     },
     {
       "name": "improve-codebase-architecture",
-      "source_body_sha256": "4377c7d965e48d022f77f8364bb9534f51ea62e61b0484714a1bba08aa260e20",
+      "source_body_sha256": "64caae764f12d57fcbade5637a9f5f52157bc367189c560b76a73bd18561277d",
       "fenced_code_sha256": [],
       "inline_code": [
         "GLOSSARY.md",
@@ -386,7 +387,7 @@
         "Strong",
         "Worth exploring",
         "Speculative",
-        "/codebase-design",
+        "codebase-design",
         "GLOSSARY.md",
         "GLOSSARY.md",
         "GLOSSARY.md",
@@ -394,8 +395,7 @@
       ],
       "skill_invocations": [
         "/tmp",
-        "/architecture-review-",
-        "/codebase-design"
+        "/architecture-review-"
       ],
       "link_targets": [
         "HTML-REPORT.md"
@@ -592,7 +592,7 @@
     },
     {
       "name": "setup-matt-pocock-skills",
-      "source_body_sha256": "09782ecc3dedf47168e1bc3f5f95850d54152670480acb7c981b257b8132a6a2",
+      "source_body_sha256": "6f149f5003d96c79b4d1e181ff3fae31c73b58bc87d1e68e86ce96a4c08722aa",
       "fenced_code_sha256": [
         "ae3b0576b6c75d6417b261cadae514404614c1a166fc778464858852b271e246"
       ],
@@ -607,6 +607,7 @@
         "GLOSSARY-MAP.md",
         "CONTEXT.md",
         "CONTEXT-MAP.md",
+        "CLAUDE.md",
         "git mv",
         "GLOSSARY",
         "docs/agents/domain.md",
@@ -735,7 +736,7 @@
     },
     {
       "name": "tdd",
-      "source_body_sha256": "eb5d2c89ebc29d4a6a522fa0d024d31964e5acab7584597d2430de8299caa6b3",
+      "source_body_sha256": "073fb847a798d5341b61c14178c8761249a401c354ecb6c022ac3e2cef091493",
       "fenced_code_sha256": [],
       "inline_code": [
         "GLOSSARY.md",
@@ -760,17 +761,18 @@
         "-",
         "-",
         "-",
+        "-",
         "-"
       ],
       "html_comments": [],
       "html_tags": [],
-      "strong_marker_count": 20,
+      "strong_marker_count": 22,
       "italic_marker_count": 2,
       "italic_asterisk_count": 0
     },
     {
       "name": "teach",
-      "source_body_sha256": "a2cf46203ddd2150f095e93f2e51da160cb52f30f94db692fc3108659f6fed2d",
+      "source_body_sha256": "a4ea1aca257925caeb3572583bee7cb865c3afbd348ce8d95b465cfe1a45e3d6",
       "fenced_code_sha256": [],
       "inline_code": [
         "./lessons/",
@@ -1024,7 +1026,7 @@
     },
     {
       "name": "wayfinder",
-      "source_body_sha256": "57202c8b3ca9b3dc4d7774bd1597e1c2c9baaf18c85bfd6a1309998ab0f21cdd",
+      "source_body_sha256": "7ea99b8678573a893286be12ebdfb3e857ade1f24adbb5035827660dcf0b7bc9",
       "fenced_code_sha256": [
         "f777a97a213392fb012b3f450ecbac9411d29e210648ecf249f8afbac853d8f3",
         "8ba951a7eb6f0f41edec177a53f870c35ffb7fd107de754e17cb9d3d77f9d7b8"
@@ -1045,7 +1047,8 @@
         "research",
         "research/<name>",
         "wayfinder:<type>",
-        "## Notes"
+        "## Notes",
+        "## Decisions so far"
       ],
       "skill_invocations": [
         "/setup-matt-pocock-skills"
@@ -1094,7 +1097,7 @@
         "<name>",
         "<type>"
       ],
-      "strong_marker_count": 106,
+      "strong_marker_count": 108,
       "italic_marker_count": 12,
       "italic_asterisk_count": 0
     },
@@ -1664,13 +1667,13 @@
     },
     {
       "path": "quality/improve-codebase-architecture/HTML-REPORT.md",
-      "source_body_sha256": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528",
+      "source_body_sha256": "deb066baae18bfb513f42895e3a805e3937720cb7966b4f41923055f69abc6b4",
       "fenced_code_sha256": [
         "41bec0d5fdcbff9d018a9acbd84ff117845066f984db04c743a4b7916541a18b",
         "ef3aa47f284f5289b4697f4283448605fbc3b0eafb33af9933091a4babf83312"
       ],
       "inline_code": [
-        "/codebase-design",
+        "codebase-design",
         "<article>",
         "Strong",
         "Worth exploring",
@@ -1688,14 +1691,10 @@
         "h-12 border-l-4",
         "font-serif",
         "text-xs uppercase tracking-wider",
-        "/codebase-design",
-        "/codebase-design"
+        "codebase-design",
+        "codebase-design"
       ],
-      "skill_invocations": [
-        "/codebase-design",
-        "/codebase-design",
-        "/codebase-design"
-      ],
+      "skill_invocations": [],
       "link_targets": [],
       "heading_levels": [
         1,
@@ -1816,7 +1815,7 @@
     },
     {
       "path": "workflow/setup-matt-pocock-skills/issue-tracker-github.md",
-      "source_body_sha256": "e1e8bb49fbc9db7b4d469e5b92bc8cdac9fff16829cbbd5c2f6b59b97792de54",
+      "source_body_sha256": "ba87daa828db9353ba130f75a5d116a4cac77cffd0b349bf9ab10db72a9e3eb3",
       "fenced_code_sha256": [],
       "inline_code": [
         "gh",
@@ -1885,7 +1884,8 @@
         "Blocked by",
         "gh issue edit <n> --add-assignee @me",
         "gh issue comment <n> --body \"<answer>\"",
-        "gh issue close <n>"
+        "gh issue close <n>",
+        "## Decisions so far"
       ],
       "skill_invocations": [
         "/issues",
@@ -1979,7 +1979,7 @@
     },
     {
       "path": "workflow/setup-matt-pocock-skills/issue-tracker-gitlab.md",
-      "source_body_sha256": "947602d33a80f98f939fb990995b8f95a3459b114b919c4221d08bd75d7cffe0",
+      "source_body_sha256": "f18c649797b91d0d4e6848de74087c51c7cc332747ab1e4307ac4dcec26deedd",
       "fenced_code_sha256": [],
       "inline_code": [
         "glab",
@@ -1997,14 +1997,12 @@
         "glab issue note <number> --message \"...\"",
         "glab mr create",
         "glab mr view",
-        "glab mr note",
+        "glab mr note create",
         "gh pr ...",
         "mr",
         "pr",
-        "note",
-        "--message",
-        "comment",
-        "--body",
+        "note create --message",
+        "comment --body",
         "git remote -v",
         "glab",
         "yes",
@@ -2014,7 +2012,7 @@
         "glab mr view <number> --comments",
         "glab mr diff <number>",
         "glab mr list -O json",
-        "glab mr note",
+        "glab mr note create",
         "glab mr update --label",
         "--unlabel",
         "glab mr close",
@@ -2040,7 +2038,8 @@
         "Blocked by",
         "glab issue update <n> --assignee @me",
         "glab issue note <n> --message \"<answer>\"",
-        "glab issue close <n>"
+        "glab issue close <n>",
+        "## Decisions so far"
       ],
       "skill_invocations": [
         "/triage",
@@ -2111,7 +2110,7 @@
     },
     {
       "path": "workflow/setup-matt-pocock-skills/issue-tracker-local.md",
-      "source_body_sha256": "7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e",
+      "source_body_sha256": "53615e49ad8a9d0bcfc2435274bff8c8e9802b769f2565f729324390b3d67f8d",
       "fenced_code_sha256": [],
       "inline_code": [
         ".scratch/",
@@ -2141,6 +2140,7 @@
         "Status: claimed",
         "## Answer",
         "Status: resolved",
+        "## Decisions so far",
         "map.md"
       ],
       "skill_invocations": [
